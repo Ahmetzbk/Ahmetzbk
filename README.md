@@ -7,7 +7,7 @@ Each one below started as "I want this for myself"; they are live, so you can tr
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/Ahmetzbk/tini"><img src="https://github.com/Ahmetzbk/tini/raw/main/docs/banner.png" alt="Tını"></a>
 
 **[Tını](https://github.com/Ahmetzbk/tini)** — music recommendations from my own Spotify / YouTube
@@ -16,15 +16,7 @@ before Wrapped.
 
 [Try it](https://muzik-oneri.ozbekahmet329.workers.dev) · [Code](https://github.com/Ahmetzbk/tini)
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/Ahmetzbk/seans"><img src="https://github.com/Ahmetzbk/seans/raw/main/docs/banner.png" alt="Seans"></a>
-
-**[Seans](https://github.com/Ahmetzbk/seans)** — what to watch tonight, picked from my Letterboxd
-ratings, with the reason and where it streams in Turkey. No Letterboxd? A five-question quiz.
-
-[Try it](https://film-oneri.ozbekahmet329.workers.dev) · [Code](https://github.com/Ahmetzbk/seans)
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/Ahmetzbk/kas-defteri"><img src="https://github.com/Ahmetzbk/kas-defteri/raw/main/docs/banner.png" alt="Kas Defteri"></a>
 
 **[Kas Defteri](https://github.com/Ahmetzbk/kas-defteri)** — my training log: a 3D mascot shows
@@ -43,4 +35,4 @@ my direction.
 ---
 
 <sub>🇹🇷 Kendi ihtiyacım için uygulamalar yapıyorum ve hepsini her gün kullanıyorum: müzik önerileri
-(Tını), film önerileri (Seans) ve antrenman defteri (Kas Defteri). Hepsi canlı, sen de deneyebilirsin.</sub>
+(Tını) ve antrenman defteri (Kas Defteri). Hepsi canlı, sen de deneyebilirsin.</sub>
